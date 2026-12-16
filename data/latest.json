@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T19:23:32.395Z",
-    "startedAt": "2026-12-16T19:23:00.563Z",
-    "totalEventsCount": 5071,
-    "newEventsThisRun": 260,
-    "rawArticleCount": 3667,
+    "generatedAt": "2026-12-16T19:33:13.227Z",
+    "startedAt": "2026-12-16T19:32:44.055Z",
+    "totalEventsCount": 5073,
+    "newEventsThisRun": 205,
+    "rawArticleCount": 2726,
     "feedHealth": [
       {
         "id": "bbc-world",
         "label": "BBC News – World",
-        "status": "ok",
-        "count": 27,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "guardian-world",
@@ -20,7 +20,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "sky-world",
@@ -28,7 +28,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "ndtv-top",
@@ -36,7 +36,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "toi-top",
@@ -44,7 +44,7 @@
         "status": "ok",
         "count": 45,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "hindu-national",
@@ -52,7 +52,7 @@
         "status": "ok",
         "count": 60,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "htimes-india",
@@ -60,7 +60,7 @@
         "status": "ok",
         "count": 100,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "npr-world",
@@ -68,7 +68,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "cbs-world",
@@ -76,7 +76,7 @@
         "status": "ok",
         "count": 30,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "nyt-world",
@@ -84,7 +84,7 @@
         "status": "ok",
         "count": 57,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "aljazeera-all",
@@ -92,7 +92,7 @@
         "status": "ok",
         "count": 25,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "dw-world",
@@ -100,15 +100,15 @@
         "status": "ok",
         "count": 0,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "france24-world",
         "label": "France 24 – World",
-        "status": "ok",
-        "count": 24,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "status": "error",
+        "count": 0,
+        "error": "HTTP 403",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "scmp-world",
@@ -116,7 +116,7 @@
         "status": "ok",
         "count": 50,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "cna-asia",
@@ -124,7 +124,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "cnn-top-stories-usa",
@@ -132,7 +132,7 @@
         "status": "ok",
         "count": 69,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "cnn-world-usa",
@@ -140,7 +140,7 @@
         "status": "ok",
         "count": 29,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "abc-news-top-stories-usa",
@@ -148,7 +148,7 @@
         "status": "ok",
         "count": 25,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "abc-news-us-headlines-usa",
@@ -156,7 +156,7 @@
         "status": "ok",
         "count": 25,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "nbc-news-usa",
@@ -164,7 +164,7 @@
         "status": "ok",
         "count": 25,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "fox-news-latest-usa",
@@ -172,7 +172,7 @@
         "status": "ok",
         "count": 0,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "fox-news-national-usa",
@@ -180,7 +180,7 @@
         "status": "ok",
         "count": 0,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "politico-usa",
@@ -188,7 +188,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-hill-usa",
@@ -196,7 +196,7 @@
         "status": "ok",
         "count": 15,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "wsj-world-news-usa",
@@ -204,7 +204,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "wsj-us-business-usa",
@@ -212,7 +212,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "la-times-usa",
@@ -220,23 +220,23 @@
         "status": "ok",
         "count": 93,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "ny-post-usa",
         "label": "NY Post (USA)",
         "status": "ok",
-        "count": 23,
+        "count": 24,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "newsweek-usa",
         "label": "Newsweek (USA)",
-        "status": "ok",
-        "count": 20,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "status": "error",
+        "count": 0,
+        "error": "HTTP 406",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-atlantic-usa",
@@ -244,7 +244,7 @@
         "status": "ok",
         "count": 0,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "orlando-sentinel-usa",
@@ -252,7 +252,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 406",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "hartford-courant-usa",
@@ -260,7 +260,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "miami-herald-usa",
@@ -268,7 +268,7 @@
         "status": "error",
         "count": 0,
         "error": "This operation was aborted",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "denver-post-usa",
@@ -276,7 +276,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "star-tribune-minneapolis-usa",
@@ -284,7 +284,7 @@
         "status": "ok",
         "count": 12,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "houston-chronicle-usa",
@@ -292,7 +292,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "boston-globe-usa",
@@ -300,7 +300,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "cbc-news-top-stories-canada",
@@ -308,7 +308,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "cbc-news-world-canada",
@@ -316,7 +316,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "global-news-canada-canada",
@@ -324,23 +324,23 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "toronto-star-canada",
         "label": "Toronto Star (Canada)",
-        "status": "ok",
-        "count": 10,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "status": "error",
+        "count": 0,
+        "error": "No RSS/Atom feed found - checked the page's own <link> tag and common feed paths (/feed, /rss, /rss.xml, etc). This site may not publish RSS, or its feed lives somewhere non-standard.",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "bbc-uk-uk",
         "label": "BBC UK (UK)",
         "status": "ok",
-        "count": 25,
+        "count": 26,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "bbc-business-uk",
@@ -348,7 +348,7 @@
         "status": "ok",
         "count": 51,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "bbc-technology-uk",
@@ -356,7 +356,7 @@
         "status": "ok",
         "count": 21,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "bbc-england-uk",
@@ -364,7 +364,7 @@
         "status": "ok",
         "count": 24,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-guardian-uk-uk",
@@ -372,7 +372,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-guardian-business-uk",
@@ -380,7 +380,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-independent-uk",
@@ -388,15 +388,15 @@
         "status": "ok",
         "count": 100,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-telegraph-uk",
         "label": "The Telegraph (UK)",
-        "status": "error",
-        "count": 0,
-        "error": "HTTP 402",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "status": "ok",
+        "count": 120,
+        "error": null,
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "metro-uk-uk",
@@ -404,7 +404,7 @@
         "status": "ok",
         "count": 29,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "evening-standard-uk",
@@ -412,7 +412,7 @@
         "status": "ok",
         "count": 100,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "ny-daily-news-usa",
@@ -420,7 +420,7 @@
         "status": "error",
         "count": 0,
         "error": "No RSS/Atom feed found - checked the page's own <link> tag and common feed paths (/feed, /rss, /rss.xml, etc). This site may not publish RSS, or its feed lives somewhere non-standard.",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "daily-mail-uk-news-uk",
@@ -428,15 +428,15 @@
         "status": "ok",
         "count": 150,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-mirror-uk",
         "label": "The Mirror (UK)",
         "status": "error",
         "count": 0,
-        "error": "No RSS/Atom feed found - checked the page's own <link> tag and common feed paths (/feed, /rss, /rss.xml, etc). This site may not publish RSS, or its feed lives somewhere non-standard.",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "error": "HTTP 403",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "city-am-uk",
@@ -444,31 +444,31 @@
         "status": "ok",
         "count": 30,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "manchester-evening-news-uk",
         "label": "Manchester Evening News (UK)",
         "status": "error",
         "count": 0,
-        "error": "No RSS/Atom feed found - checked the page's own <link> tag and common feed paths (/feed, /rss, /rss.xml, etc). This site may not publish RSS, or its feed lives somewhere non-standard.",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "error": "HTTP 403",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "liverpool-echo-uk",
         "label": "Liverpool Echo (UK)",
         "status": "error",
         "count": 0,
-        "error": "No RSS/Atom feed found - checked the page's own <link> tag and common feed paths (/feed, /rss, /rss.xml, etc). This site may not publish RSS, or its feed lives somewhere non-standard.",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "error": "HTTP 403",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "glasgow-live-uk",
         "label": "Glasgow Live (UK)",
         "status": "error",
         "count": 0,
-        "error": "No RSS/Atom feed found - checked the page's own <link> tag and common feed paths (/feed, /rss, /rss.xml, etc). This site may not publish RSS, or its feed lives somewhere non-standard.",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "error": "HTTP 403",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "euronews-emea",
@@ -476,7 +476,7 @@
         "status": "ok",
         "count": 50,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "politico-europe-emea",
@@ -484,7 +484,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "dw-europe-emea",
@@ -492,7 +492,7 @@
         "status": "ok",
         "count": 0,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "times-of-israel-emea",
@@ -500,7 +500,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "jerusalem-post-emea",
@@ -508,7 +508,7 @@
         "status": "ok",
         "count": 26,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "arab-news-emea",
@@ -516,7 +516,7 @@
         "status": "ok",
         "count": 50,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-national-uae-emea",
@@ -524,7 +524,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "egypt-independent-emea",
@@ -532,7 +532,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "news24-south-africa-emea",
@@ -540,7 +540,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "allafrica-headlines-emea",
@@ -548,7 +548,7 @@
         "status": "ok",
         "count": 32,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "daily-maverick-south-africa-emea",
@@ -556,7 +556,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "der-spiegel-international-emea",
@@ -564,7 +564,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "swiss-info-english-emea",
@@ -572,7 +572,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 410",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "rfi-english-emea",
@@ -580,7 +580,7 @@
         "status": "ok",
         "count": 21,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-moscow-times-emea",
@@ -588,7 +588,7 @@
         "status": "ok",
         "count": 50,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "kyiv-independent-emea",
@@ -596,7 +596,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "middle-east-eye-emea",
@@ -604,7 +604,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "premium-times-nigeria-emea",
@@ -612,7 +612,7 @@
         "status": "ok",
         "count": 15,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "nation-africa-kenya-emea",
@@ -620,7 +620,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "japan-times-apac",
@@ -628,7 +628,7 @@
         "status": "ok",
         "count": 30,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-straits-times-singapore-apac",
@@ -636,7 +636,7 @@
         "status": "ok",
         "count": 42,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-straits-times-asia-apac",
@@ -644,7 +644,7 @@
         "status": "ok",
         "count": 50,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "abc-news-australia-apac",
@@ -652,7 +652,7 @@
         "status": "ok",
         "count": 25,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "sydney-morning-herald-apac",
@@ -660,7 +660,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-age-australia-apac",
@@ -668,7 +668,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "bangkok-post-top-stories-apac",
@@ -676,7 +676,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "jakarta-post-apac",
@@ -684,7 +684,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "philippine-daily-inquirer-apac",
@@ -692,7 +692,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "taipei-times-apac",
@@ -700,7 +700,7 @@
         "status": "ok",
         "count": 0,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "dawn-pakistan-apac",
@@ -708,7 +708,7 @@
         "status": "ok",
         "count": 0,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-news-international-pakistan-apac",
@@ -716,7 +716,7 @@
         "status": "ok",
         "count": 50,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.287Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "hindustan-times-world-apac",
@@ -724,7 +724,7 @@
         "status": "ok",
         "count": 100,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "deccan-herald-apac",
@@ -732,7 +732,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-star-malaysia-apac",
@@ -740,7 +740,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "new-zealand-herald-apac",
@@ -748,7 +748,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "china-daily-apac",
@@ -756,7 +756,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "korea-herald-apac",
@@ -764,7 +764,7 @@
         "status": "ok",
         "count": 0,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "mercopress-argentina-latam",
@@ -772,7 +772,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "mercopress-brazil-latam",
@@ -780,7 +780,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "mercopress-international-latam",
@@ -788,7 +788,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "mercopress-latin-america-latam",
@@ -796,7 +796,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "mercopress-mercosur-latam",
@@ -804,7 +804,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "mercopress-paraguay-latam",
@@ -812,7 +812,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "mercopress-uruguay-latam",
@@ -820,7 +820,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "mercopress-venezuela-latam",
@@ -828,7 +828,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "mercopress-falkland-islands-latam",
@@ -836,7 +836,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "rio-times-brazil-latam",
@@ -844,7 +844,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "mexico-news-daily-latam",
@@ -852,7 +852,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "buenos-aires-times-latam",
@@ -860,7 +860,7 @@
         "status": "ok",
         "count": 100,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "anadolu-agency-english-mena",
@@ -868,7 +868,7 @@
         "status": "ok",
         "count": 30,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "trt-world-mena",
@@ -876,7 +876,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "egypt-today-mena",
@@ -884,7 +884,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "morocco-world-news-mena",
@@ -892,7 +892,7 @@
         "status": "error",
         "count": 0,
         "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-north-africa-post-mena",
@@ -900,7 +900,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "vanguard-nigeria-africa",
@@ -908,7 +908,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "punch-nigeria-africa",
@@ -916,47 +916,47 @@
         "status": "ok",
         "count": 30,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-local-germany-europe",
         "label": "The Local Germany (Europe)",
-        "status": "error",
-        "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "ok",
+        "count": 20,
+        "error": null,
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-local-france-europe",
         "label": "The Local France (Europe)",
-        "status": "error",
-        "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "ok",
+        "count": 20,
+        "error": null,
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-local-sweden-europe",
         "label": "The Local Sweden (Europe)",
-        "status": "error",
-        "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "ok",
+        "count": 20,
+        "error": null,
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-local-italy-europe",
         "label": "The Local Italy (Europe)",
-        "status": "error",
-        "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "ok",
+        "count": 20,
+        "error": null,
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-local-spain-europe",
         "label": "The Local Spain (Europe)",
-        "status": "error",
-        "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "ok",
+        "count": 20,
+        "error": null,
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "prague-morning-europe",
@@ -964,7 +964,7 @@
         "status": "ok",
         "count": 10,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "times-of-malta-europe",
@@ -972,31 +972,31 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "cyprus-mail-europe",
         "label": "Cyprus Mail (Europe)",
-        "status": "ok",
-        "count": 20,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "yonhap-news-english-apac",
         "label": "Yonhap News English (APAC)",
-        "status": "ok",
-        "count": 103,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "kyodo-news-english-apac",
         "label": "Kyodo News English (APAC)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "ndtv-india-news-india",
@@ -1004,7 +1004,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "ndtv-world-news-india",
@@ -1012,7 +1012,7 @@
         "status": "ok",
         "count": 20,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "ndtv-latest-india",
@@ -1020,183 +1020,183 @@
         "status": "ok",
         "count": 100,
         "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "indian-express-all-india",
         "label": "Indian Express All (India)",
-        "status": "ok",
-        "count": 200,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "HTTP 403",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "indian-express-india-section-india",
         "label": "Indian Express India Section (India)",
-        "status": "ok",
-        "count": 200,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "HTTP 403",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "financial-express-india",
         "label": "Financial Express (India)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 410",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "business-standard-latest-india",
         "label": "Business Standard Latest (India)",
-        "status": "ok",
-        "count": 100,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "livemint-news-india",
         "label": "LiveMint News (India)",
-        "status": "ok",
-        "count": 35,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "moneycontrol-latest-india",
         "label": "Moneycontrol Latest (India)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "economic-times-top-stories-india",
         "label": "Economic Times Top Stories (India)",
-        "status": "ok",
-        "count": 51,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "dna-india-india",
         "label": "DNA India (India)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-telegraph-india-india",
         "label": "The Telegraph India (India)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-print-india",
         "label": "The Print (India)",
         "status": "error",
         "count": 0,
-        "error": "No RSS/Atom feed found - checked the page's own <link> tag and common feed paths (/feed, /rss, /rss.xml, etc). This site may not publish RSS, or its feed lives somewhere non-standard.",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "scroll-in-india",
         "label": "Scroll.in (India)",
-        "status": "ok",
-        "count": 100,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "firstpost-india-india",
         "label": "Firstpost India (India)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "the-statesman-india",
         "label": "The Statesman (India)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "tribune-india-india",
         "label": "Tribune India (India)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "free-press-journal-india",
         "label": "Free Press Journal (India)",
-        "status": "ok",
-        "count": 90,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "outlook-india-national-india",
         "label": "Outlook India National (India)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 404",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "india-today-home-india",
         "label": "India Today Home (India)",
-        "status": "ok",
-        "count": 133,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "zee-news-india-india",
         "label": "Zee News India (India)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "news18-india-india",
         "label": "News18 India (India)",
         "status": "error",
         "count": 0,
-        "error": "HTTP 403",
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "propublica",
         "label": "propublica",
-        "status": "ok",
-        "count": 20,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "politico-politics-feed",
         "label": "Politico (Politics Feed)",
-        "status": "ok",
-        "count": 30,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "status": "error",
+        "count": 0,
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       },
       {
         "id": "asahi-shimbun",
         "label": "Asahi Shimbun",
-        "status": "ok",
+        "status": "error",
         "count": 0,
-        "error": null,
-        "checkedAt": "2026-12-16T19:23:16.288Z"
+        "error": "fetch failed",
+        "checkedAt": "2026-12-16T19:32:59.892Z"
       }
     ],
     "allCategories": [
@@ -1277,12 +1277,12 @@
       }
     ],
     "categoriesPresent": [
+      "crime",
       "political_instability",
       "civil_unrest",
       "corporate_reputation",
       "terrorism",
       "natural_disaster",
-      "crime",
       "cyber_threats",
       "geopolitical",
       "executive_threats",
@@ -1294,6 +1294,35 @@
     ]
   },
   "events": [
+    {
+      "id": "https://www.riotimesonline.com/mexican-mayor-faces-second-extortion-warrant/",
+      "title": "Mexican Mayor Faces Second Extortion Warrant",
+      "description": "<p>Prosecutors in the State of Mexico say a second arrest warrant has been served on Malinalco's mayor on leave, who says she is innocent.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/mexican-mayor-faces-second-extortion-warrant/\">Mexican Mayor Faces Second Extortion Warrant</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "bluf": "Mexican Mayor Faces Second Extortion Warrant. Classified under Crime. Reported by 1 outlet.",
+      "category": "crime",
+      "categoryLabel": "Crime",
+      "categoryColor": "#9aa5b1",
+      "severity": "LOW",
+      "country": "Mexico",
+      "lat": 23.6,
+      "lon": -102.5,
+      "publishedAt": "2026-12-16T19:23:26+00:00",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "url": "https://www.riotimesonline.com/mexican-mayor-faces-second-extortion-warrant/",
+          "label": "Rio Times Brazil (LatAm)",
+          "domain": "riotimesonline.com",
+          "publishedAt": "2026-12-16T19:23:26.000Z"
+        }
+      ],
+      "primaryUrl": "https://www.riotimesonline.com/mexican-mayor-faces-second-extortion-warrant/",
+      "primaryDomain": "riotimesonline.com",
+      "hasExecutiveTitle": false,
+      "corporateScore": 0,
+      "isCorporate": false,
+      "isLikelyPolitical": true
+    },
     {
       "id": "https://www.indiatoday.in/india/story/allahabad-high-court-backs-interfaith-live-in-couples-right-to-live-together-by-choice-3062829-2026-12-17?utm_source=rss",
       "title": "Allahabad HC backs interfaith live-in couples' right to live together by choice",
@@ -1322,6 +1351,35 @@
       "corporateScore": 0,
       "isCorporate": false,
       "isLikelyPolitical": false
+    },
+    {
+      "id": "https://www.riotimesonline.com/mexican-opposition-mayoral-hopeful-shot-dead/",
+      "title": "Mexican Mayoral Hopeful Oswaldo Castañeda Shot Dead",
+      "description": "<p>A mayoral hopeful of Mexico's new party Somos was shot dead in Morelos, days after a PAN aspirant was killed in Oaxaca; no motive or arrest is reported.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/mexican-opposition-mayoral-hopeful-shot-dead/\">Mexican Mayoral Hopeful Oswaldo Castañeda Shot Dead</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "bluf": "Mexican Mayoral Hopeful Oswaldo Castañeda Shot Dead. Classified under Crime. Reported by 1 outlet.",
+      "category": "crime",
+      "categoryLabel": "Crime",
+      "categoryColor": "#9aa5b1",
+      "severity": "HIGH",
+      "country": "Mexico",
+      "lat": 23.6,
+      "lon": -102.5,
+      "publishedAt": "2026-12-16T19:17:52+00:00",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "url": "https://www.riotimesonline.com/mexican-opposition-mayoral-hopeful-shot-dead/",
+          "label": "Rio Times Brazil (LatAm)",
+          "domain": "riotimesonline.com",
+          "publishedAt": "2026-12-16T19:17:52.000Z"
+        }
+      ],
+      "primaryUrl": "https://www.riotimesonline.com/mexican-opposition-mayoral-hopeful-shot-dead/",
+      "primaryDomain": "riotimesonline.com",
+      "hasExecutiveTitle": false,
+      "corporateScore": 0,
+      "isCorporate": false,
+      "isLikelyPolitical": true
     },
     {
       "id": "https://www.smh.com.au/national/youth-crime-protest-calls-for-tougher-penalties-after-alleged-assaults-20261217-p61n4u.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
@@ -2417,7 +2475,7 @@
       "lat": 54,
       "lon": -2.9,
       "publishedAt": "2026-12-16T17:35:35+00:00",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "sources": [
         {
           "url": "https://www.smh.com.au/world/europe/harry-potter-world-premiere-attracts-trans-rights-protest-against-jk-rowling-20261217-p61n40.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
@@ -2430,6 +2488,12 @@
           "label": "The Age Australia (APAC)",
           "domain": "theage.com.au",
           "publishedAt": "2026-12-16T17:35:35.000Z"
+        },
+        {
+          "url": "https://www.standard.co.uk/news/harry-potter-premiere-leicester-square-hbo-b1309316.html",
+          "label": "Evening Standard (UK)",
+          "domain": "standard.co.uk",
+          "publishedAt": "2026-12-16T19:23:25.000Z"
         }
       ],
       "primaryUrl": "https://www.smh.com.au/world/europe/harry-potter-world-premiere-attracts-trans-rights-protest-against-jk-rowling-20261217-p61n40.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
@@ -4456,7 +4520,7 @@
       "category": "executive_threats",
       "categoryLabel": "Executive Threats",
       "categoryColor": "#5b8def",
-      "severity": "MEDIUM",
+      "severity": "LOW",
       "country": "China",
       "lat": 35.9,
       "lon": 104.2,
@@ -4468,13 +4532,19 @@
           "label": "Hindustan Times World (APAC)",
           "domain": "hindustantimes.com",
           "publishedAt": "2026-12-16T13:28:18.000Z"
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/us-news/nvidias-legal-troubles-mount-as-new-york-opens-probe-into-ceo-jensen-huang-s-affairs-101797445356586.html",
+          "label": "Hindustan Times World (APAC)",
+          "domain": "hindustantimes.com",
+          "publishedAt": "2026-12-16T19:23:50.000Z"
         }
       ],
       "primaryUrl": "https://www.hindustantimes.com/world-news/us-news/new-york-ag-tish-james-expands-probe-into-nvidia-over-ceo-jensen-huang-s-affair-with-suspected-chinese-spy-101797426932593.html",
       "primaryDomain": "hindustantimes.com",
       "hasExecutiveTitle": true,
-      "corporateScore": 1,
-      "isCorporate": false,
+      "corporateScore": 3,
+      "isCorporate": true,
       "isLikelyPolitical": false
     },
     {
@@ -6159,6 +6229,59 @@
       "isLikelyPolitical": false
     },
     {
+      "id": "https://timesofindia.indiatimes.com/india/police-alerted-family-for-4-days-congress-leader-kamal-kishore-shot-dead-near-party-office/articleshow/136788397.cms",
+      "title": "Kamal Kishore shot dead: Congress blames Mann govt, AAP says 'Chandigarh governed by BJP'",
+      "description": null,
+      "bluf": "Kamal Kishore shot dead. Classified under Crime. Reported by 1 outlet.",
+      "category": "crime",
+      "categoryLabel": "Crime",
+      "categoryColor": "#9aa5b1",
+      "severity": "HIGH",
+      "country": "India",
+      "lat": 22,
+      "lon": 79,
+      "publishedAt": "2026-12-16T11:17:27+00:00",
+      "sourceCount": 4,
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/india/police-alerted-family-for-4-days-congress-leader-kamal-kishore-shot-dead-near-party-office/articleshow/136788397.cms",
+          "label": "Times of India – Top Stories",
+          "domain": "timesofindia.indiatimes.com",
+          "publishedAt": "2026-12-16T11:17:27.000Z"
+        },
+        {
+          "url": "https://www.ndtv.com/india-news/who-was-kamal-kishore-sharma-punjab-congress-leader-shot-dead-in-chandigarh-12472952#publisher=newsstand",
+          "label": "NDTV Latest (India)",
+          "domain": "ndtv.com",
+          "publishedAt": "2026-12-16T14:14:47.000Z"
+        },
+        {
+          "url": "https://www.hindustantimes.com/india-news/kamal-kishore-sharma-dies-after-being-shot-at-outside-punjab-congress-office-chandigarh-101797419106640.html",
+          "label": "Hindustan Times – India News",
+          "domain": "hindustantimes.com",
+          "publishedAt": "2026-12-16T11:12:30.000Z"
+        },
+        {
+          "url": "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand",
+          "label": "NDTV Latest (India)",
+          "domain": "ndtv.com",
+          "publishedAt": "2026-12-16T14:35:50.000Z"
+        },
+        {
+          "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece",
+          "label": "The Hindu – National",
+          "domain": "thehindu.com",
+          "publishedAt": "2026-12-16T18:53:12.000Z"
+        }
+      ],
+      "primaryUrl": "https://timesofindia.indiatimes.com/india/police-alerted-family-for-4-days-congress-leader-kamal-kishore-shot-dead-near-party-office/articleshow/136788397.cms",
+      "primaryDomain": "timesofindia.indiatimes.com",
+      "hasExecutiveTitle": false,
+      "corporateScore": 0,
+      "isCorporate": false,
+      "isLikelyPolitical": true
+    },
+    {
       "id": "https://www.riotimesonline.com/sao-paulo-rio-brace-flood-storms/",
       "title": "São Paulo and Rio Brace for Flood Storms",
       "description": "<p>A slow cold front is set to drop 50 to 100 mm of rain on parts of São Paulo state by 17 December, after floods killed two women in the capital on Monday.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/sao-paulo-rio-brace-flood-storms/\">São Paulo and Rio Brace for Flood Storms</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
@@ -6877,7 +7000,7 @@
       "category": "crime",
       "categoryLabel": "Crime",
       "categoryColor": "#9aa5b1",
-      "severity": "HIGH",
+      "severity": "LOW",
       "country": "India",
       "lat": 22,
       "lon": 79,
@@ -7001,10 +7124,10 @@
       ],
       "primaryUrl": "https://www.indiatoday.in/india/story/congress-leader-kamal-kishore-sharma-shot-in-stomach-near-party-office-in-chandigarh-3062478-2026-12-16?utm_source=rss",
       "primaryDomain": "indiatoday.in",
-      "hasExecutiveTitle": true,
-      "corporateScore": 3,
-      "isCorporate": true,
-      "isLikelyPolitical": false
+      "hasExecutiveTitle": false,
+      "corporateScore": 0,
+      "isCorporate": false,
+      "isLikelyPolitical": true
     },
     {
       "id": "https://newsinfo.inquirer.net/2358766/adiong-alonto-i-didnt-get-reward-for-backing-duterte-impeachment",
@@ -8407,41 +8530,6 @@
       "isLikelyPolitical": true
     },
     {
-      "id": "https://indianexpress.com/article/india/ed-searches-subhash-chandra-essel-group-lic-housing-finance-loan-fraud-11008182/",
-      "title": "ED searches 15 sites across 3 states in Subhash Chandra loan fraud case",
-      "description": null,
-      "bluf": "ED searches 15 sites across 3 states in Subhash Chandra loan fraud case. Classified under Crime. Reported by 1 outlet.",
-      "category": "crime",
-      "categoryLabel": "Crime",
-      "categoryColor": "#9aa5b1",
-      "severity": "LOW",
-      "country": "Unknown",
-      "lat": null,
-      "lon": null,
-      "publishedAt": "2026-12-16T08:11:39+00:00",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "url": "https://indianexpress.com/article/india/ed-searches-subhash-chandra-essel-group-lic-housing-finance-loan-fraud-11008182/",
-          "label": "Indian Express All (India)",
-          "domain": "indianexpress.com",
-          "publishedAt": "2026-12-16T08:11:39.000Z"
-        },
-        {
-          "url": "https://indianexpress.com/article/india/ed-searches-subhash-chandra-essel-group-lic-housing-finance-loan-fraud-11008182/",
-          "label": "Indian Express India Section (India)",
-          "domain": "indianexpress.com",
-          "publishedAt": "2026-12-16T08:11:39.000Z"
-        }
-      ],
-      "primaryUrl": "https://indianexpress.com/article/india/ed-searches-subhash-chandra-essel-group-lic-housing-finance-loan-fraud-11008182/",
-      "primaryDomain": "indianexpress.com",
-      "hasExecutiveTitle": false,
-      "corporateScore": 0,
-      "isCorporate": false,
-      "isLikelyPolitical": false
-    },
-    {
       "id": "https://www.indiatoday.in/cities/chennai/story/chennai-water-crisis-udhayanidhi-warns-reservoirs-at-33-percent-capacity-ptag-3062202-2026-12-16?utm_source=rss",
       "title": "DMK's Udhayanidhi Stalin slams Vijay govt over looming water crisis in Chennai",
       "description": "<a href=\"https://www.indiatoday.in/cities/chennai/story/chennai-water-crisis-udhayanidhi-warns-reservoirs-at-33-percent-capacity-ptag-3062202-2026-12-16\"> <img align=\"left\" hspace=\"2\" height=\"180\" width=\"305\" alt=\"\" border=\"0\" src=\"https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/udhayanidhi-launched-a-counter-slogan-against-tvks-attack-on-dmk-photo-pti-285326840-16x9.jpg?VersionId=zNm1MDHidgNtI.UqjeVi_w.c6AyKtl0o\"> </a> DMKs Udhayanidhi Stalin slams Vijay govt over looming water crisis in Chennai",
@@ -8919,7 +9007,7 @@
       "category": "civil_unrest",
       "categoryLabel": "Civil Unrest",
       "categoryColor": "#f2b134",
-      "severity": "MEDIUM",
+      "severity": "LOW",
       "country": "Israel",
       "lat": 31,
       "lon": 34.9,
@@ -18434,7 +18522,7 @@
       "hasExecutiveTitle": false,
       "corporateScore": 0,
       "isCorporate": false,
-      "isLikelyPolitical": true
+      "isLikelyPolitical": false
     },
     {
       "id": "https://www.cityam.com/sainsburys-food-to-order-site-hit-by-cyber-attack/",
@@ -21785,7 +21873,7 @@
       "hasExecutiveTitle": false,
       "corporateScore": 0,
       "isCorporate": false,
-      "isLikelyPolitical": true
+      "isLikelyPolitical": false
     },
     {
       "id": "https://www.japantimes.co.jp/news/2026/12/15/japan/crime-legal/akira-hacker-group-crackdown/",
@@ -45609,7 +45697,7 @@
       "hasExecutiveTitle": false,
       "corporateScore": 0,
       "isCorporate": false,
-      "isLikelyPolitical": false
+      "isLikelyPolitical": true
     },
     {
       "id": "https://www.indiatoday.in/technology/news/story/trump-orders-federal-cybersecurity-review-amid-rise-in-ai-powered-cyberattacks-3059763-2026-12-12?utm_source=rss",
@@ -47684,7 +47772,7 @@
       "hasExecutiveTitle": false,
       "corporateScore": 0,
       "isCorporate": false,
-      "isLikelyPolitical": true
+      "isLikelyPolitical": false
     },
     {
       "id": "https://nypost.com/2026/12/11/sports/islanders-fall-in-overtime-to-hurricanes-for-fourth-straight-loss/",
